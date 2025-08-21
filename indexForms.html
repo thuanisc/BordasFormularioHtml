@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Candidatos - TechSolution</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            }
+
+        .form-container{
+            background-color: #fff;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+            width: 350px;
+            }
+
+        .form-container h1{
+            text-align: center;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #34495e;
+        }
+
+        input,select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #bdc3c7;
+            font-size: 14px;
+        }
+
+        input[type="radio"]{
+            width: auto;
+            margin-right: 5px;
+        }
+
+        .sexo-options {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 15px;
+        }
+
+        .btn-submit{
+            width: 100%;
+            padding: 12px;
+            background-color: #3498db;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover{
+            background-color: #2980b9;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h1>TechSolution</h1>
+        <form action="https://httpbin.org/post" method="POST">
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">E-mail</label>
+            <input type="text" id="email" name="email" required>
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha" required>
+
+            <label for="">Sexo</label>
+            <div class="sexo-options">
+                <label for=""><input type="radio" name="sexo" value="masculino" required>Masculino</label>
+                <label for=""><input type="radio" name="sexo" value="feminino" required>Feminino</label>
+                <label for=""><input type="radio" name="sexo" value="outro" required>Outro</label>
+            </div>
+
+            <label for="cargo">Cargo de interesse</label>
+            <select name="cargo" id="cargo" required>
+                <option value="">Selecione um cargo</option>
+                <option value="desenvolvedor">Desenvolvedor web</option>
+                <option value="analista">Analista de sistemas</option>
+                <option value="suporte">Suporte técnico</option>
+                <option value="redes">Administrador de redes</option>
+                <option value="seguranca">Analista de segurança</option>
+                <option value="dados">Cientista de dados</option>
+            </select>
+
+            <button type="submit" class="btn-submit">Cadastrar</button>
+        </form>
+    </div>
+    
+</body>
+</html>
